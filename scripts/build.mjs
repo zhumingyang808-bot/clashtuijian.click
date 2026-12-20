@@ -245,8 +245,8 @@ const cfHeaders = `/*
 `;
 fs.writeFileSync(path.join(outDir, '_headers'), cfHeaders, 'utf8');
 
-// 7. Run Pagefind on final dist-prod output
-run('npx', ['pagefind', '--site', outDir, '--glob', '**/*.html']);
+// 7. Run Pagefind on final dist-prod output (default glob is already **/*.html; avoids Linux bash glob expansion)
+run('npx', ['pagefind', '--site', `"${outDir}"`]);
 
 console.log(
   `[OK] Production build finished at dist-prod/: ${indexablePages.length} indexable URLs in sitemap.xml, ${rssItems.length} RSS items, Pagefind indexed.`,
