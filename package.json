@@ -1,0 +1,31 @@
+{
+  "name": "clashtuijian-click",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Clash推荐官 (clashtuijian.click) — VitePress + Vue 3 + TypeScript Clash机场推荐、套餐对比与技术知识平台",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "node scripts/build.mjs prod",
+    "check": "tsc --noEmit && tsx scripts/check-data.ts",
+    "build:preview": "node scripts/build.mjs preview",
+    "build:prod": "node scripts/build.mjs prod",
+    "preview:prod": "node scripts/serve-static.mjs dist-prod 4173",
+    "audit": "node scripts/run-audits.mjs static",
+    "audit:release": "node scripts/run-audits.mjs release",
+    "indexnow:submit": "node scripts/submit-indexnow.mjs",
+    "package:release": "node scripts/package-release.mjs"
+  },
+  "dependencies": {
+    "vitepress": "^1.6.3",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "lighthouse": "^12.4.0",
+    "pagefind": "^1.3.0",
+    "playwright-core": "^1.51.1",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}

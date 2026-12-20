@@ -1,0 +1,89 @@
+/* ==========================================================================
+   Clash推荐官 — 奶油橙 · 未来复古工业科技设计变量
+   象牙白 #F5F3ED / 纯白 #FFFFFF / 奶油灰 #ECEAE3 / 碳墨黑 #181818 / 国际橙 #FF5722
+   ========================================================================== */
+
+:root {
+  --ct-bg-canvas: #f5f3ed;
+  --ct-bg-surface: #ffffff;
+  --ct-bg-recessed: #eceae3;
+  --ct-bg-screen: #242622;
+  --ct-ink-primary: #181818;
+  --ct-ink-secondary: #424341;
+  --ct-ink-muted: #5e5e59;
+  --ct-accent: #ff5722;
+  --ct-accent-deep: #c33d12;
+  --ct-accent-soft: #fff0ea;
+  --ct-aluminum: #c9c9c5;
+  --ct-aluminum-light: #e2e0d8;
+  --ct-apricot: #ffd477;
+
+  --ct-radius-btn: 12px;
+  --ct-radius-card: 20px;
+  --ct-radius-panel: 30px;
+  --ct-radius-chassis: 36px;
+
+  --ct-shadow-soft: 0 2px 6px rgba(24, 24, 24, 0.05), 0 12px 28px rgba(24, 24, 24, 0.06);
+  --ct-shadow-chassis: 0 24px 48px -12px rgba(24, 24, 24, 0.18), 0 4px 12px rgba(24, 24, 24, 0.08);
+  --ct-shadow-key: 0 3px 0 #b8360e, 0 5px 12px rgba(195, 61, 18, 0.24);
+  --ct-shadow-key-neutral: 0 3px 0 #b7b5ae, 0 4px 10px rgba(24, 24, 24, 0.08);
+
+  --ct-font-sans: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, -apple-system, sans-serif;
+  --ct-font-mono: 'JetBrains Mono', 'SFMono-Regular', Consolas, ui-monospace, monospace;
+
+  /* 映射 VitePress 核心变量 */
+  --vp-c-bg: var(--ct-bg-canvas);
+  --vp-c-bg-alt: var(--ct-bg-recessed);
+  --vp-c-bg-elv: var(--ct-bg-surface);
+  --vp-c-bg-soft: var(--ct-bg-recessed);
+  --vp-c-text-1: var(--ct-ink-primary);
+  --vp-c-text-2: var(--ct-ink-secondary);
+  --vp-c-text-3: var(--ct-ink-muted);
+  --vp-c-divider: var(--ct-aluminum-light);
+  --vp-c-border: var(--ct-aluminum);
+  --vp-c-brand-1: var(--ct-accent-deep);
+  --vp-c-brand-2: var(--ct-accent);
+  --vp-c-brand-3: var(--ct-accent-deep);
+  --vp-c-brand-soft: var(--ct-accent-soft);
+  --vp-font-family-base: var(--ct-font-sans);
+  --vp-font-family-mono: var(--ct-font-mono);
+  --vp-nav-height: 70px;
+  --vp-sidebar-width: 272px;
+  --vp-layout-max-width: 1460px;
+}
+
+/* 独立深色模式：深炭灰 · 阳极黑铝 · 暖橙状态灯 · 钛银描边 */
+html.dark {
+  --ct-bg-canvas: #141513;
+  --ct-bg-surface: #1e201d;
+  --ct-bg-recessed: #262824;
+  --ct-bg-screen: #10120f;
+  --ct-ink-primary: #f2f0e8;
+  --ct-ink-secondary: #c2c0b8;
+  --ct-ink-muted: #93928a;
+  --ct-accent: #ff6b3d;
+  --ct-accent-deep: #ff8a65;
+  --ct-accent-soft: rgba(255, 107, 61, 0.14);
+  --ct-aluminum: #3c3f39;
+  --ct-aluminum-light: #2f322c;
+  --ct-apricot: #ffd477;
+
+  --ct-shadow-soft: 0 2px 8px rgba(0, 0, 0, 0.35), 0 14px 32px rgba(0, 0, 0, 0.42);
+  --ct-shadow-chassis: 0 28px 56px -12px rgba(0, 0, 0, 0.65), 0 6px 16px rgba(0, 0, 0, 0.4);
+  --ct-shadow-key: 0 3px 0 #9e2d0b, 0 6px 16px rgba(255, 107, 61, 0.25);
+  --ct-shadow-key-neutral: 0 3px 0 #0d0e0c, 0 5px 12px rgba(0, 0, 0, 0.35);
+
+  --vp-c-bg: var(--ct-bg-canvas);
+  --vp-c-bg-alt: var(--ct-bg-recessed);
+  --vp-c-bg-elv: var(--ct-bg-surface);
+  --vp-c-bg-soft: var(--ct-bg-recessed);
+  --vp-c-text-1: var(--ct-ink-primary);
+  --vp-c-text-2: var(--ct-ink-secondary);
+  --vp-c-text-3: var(--ct-ink-muted);
+  --vp-c-divider: var(--ct-aluminum-light);
+  --vp-c-border: var(--ct-aluminum);
+  --vp-c-brand-1: var(--ct-accent-deep);
+  --vp-c-brand-2: var(--ct-accent);
+  --vp-c-brand-3: var(--ct-accent);
+  --vp-c-brand-soft: var(--ct-accent-soft);
+}

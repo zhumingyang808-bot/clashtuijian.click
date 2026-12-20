@@ -1,0 +1,27 @@
+name: Auto Bing IndexNow Submit
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '0 3 * * 1'
+  workflow_dispatch:
+
+jobs:
+  submit-indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Wait for static deployment propagation (push only)
+        if: github.event_name == 'push'
+        run: sleep 90
+
+      - name: Submit live Sitemap URLs to Bing IndexNow
+        run: node scripts/submit-indexnow.mjs
